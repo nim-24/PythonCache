@@ -1,5 +1,4 @@
 [terminologiya_programmirovaniya.md](https://github.com/user-attachments/files/35553734/terminologiya_programmirovaniya.md)
-# Терминология для программиста 1–2 курсов
 
 Примеры кода — на Python.
 
