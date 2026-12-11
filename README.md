@@ -1,3 +1,5 @@
+# репо для справок и кеша
+
 [terminologiya_programmirovaniya.md](https://github.com/user-attachments/files/35554106/terminologiya_programmirovaniya.md)
 
 ## 1. Программирование и разработка
